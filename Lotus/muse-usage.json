@@ -1,0 +1,13 @@
+{
+  "plan": "free",
+  "weekly_used_percent": 1,
+  "weekly_remaining_percent": 99,
+  "reset_at": "2026-12-29T04:52:00+08:00",
+  "reset_text": "12月29日 04:52",
+  "extra_used_percent": 0.0,
+  "extra_remaining_tokens": 30000000000,
+  "extra_remaining_text": "300亿",
+  "updated_at": "2026-12-22T09:35:59+08:00",
+  "updated_text": "12/22 09:35",
+  "display_text": "Muse 本周已用 1%\n额外剩余 300亿\n12月29日 04:52 重置"
+}
