@@ -7,7 +7,37 @@
   "extra_used_percent": 0.0,
   "extra_remaining_tokens": 31000000000,
   "extra_remaining_text": "310亿",
-  "updated_at": "2026-12-24T16:10:28+08:00",
-  "updated_text": "12/24 16:10",
+  "updated_at": "2026-12-24T17:22:28+08:00",
+  "updated_text": "12/24 17:22",
+  "lines": [
+    {
+      "name": "Lotus协作巡检",
+      "tasks": 1,
+      "runs_per_day": 144,
+      "tokens_per_day": 5760000,
+      "note": "每10分钟巡检 lotus-task-hub 看板，没活安静结束，有活认领执行（执行部分未计入估算）"
+    },
+    {
+      "name": "心跳与功能提示",
+      "tasks": 2,
+      "runs_per_day": 49,
+      "tokens_per_day": 990000,
+      "note": "heartbeat 每30分钟 + 每日功能小提示1次"
+    },
+    {
+      "name": "系统Feed",
+      "tasks": 25,
+      "runs_per_day": 24,
+      "tokens_per_day": 724000,
+      "note": "系统 feed-pulse 每小时1次（24个）+ profile-image 每周1次"
+    },
+    {
+      "name": "用量同步",
+      "tasks": 1,
+      "runs_per_day": 12,
+      "tokens_per_day": 300000,
+      "note": "每2小时查用量并同步 Widgy 数据文件"
+    }
+  ],
   "display_text": "Muse 本周已用 29%\n额外剩余 310亿\n12月29日 09:09 重置"
 }
