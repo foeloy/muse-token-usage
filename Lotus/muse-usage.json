@@ -1,13 +1,13 @@
 {
   "plan": "free",
-  "weekly_used_percent": 25,
-  "weekly_remaining_percent": 75,
+  "weekly_used_percent": 30,
+  "weekly_remaining_percent": 70,
   "reset_at": "2026-12-29T04:52:00+08:00",
   "reset_text": "12月29日 04:52",
   "extra_used_percent": 0.0,
   "extra_remaining_tokens": 30000000000,
   "extra_remaining_text": "300亿",
-  "updated_at": "2026-12-24T15:59:59+08:00",
-  "updated_text": "12/24 15:59",
-  "display_text": "Muse 本周已用 25%\n额外剩余 300亿\n12月29日 04:52 重置"
+  "updated_at": "2026-12-24T18:00:05+08:00",
+  "updated_text": "12/24 18:00",
+  "display_text": "Muse 本周已用 30%\n额外剩余 300亿\n12月29日 04:52 重置"
 }
