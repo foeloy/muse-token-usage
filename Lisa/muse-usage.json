@@ -1,0 +1,51 @@
+{
+  "plan": "Free",
+  "weekly_used_percent": 13.0,
+  "weekly_remaining_percent": 87.0,
+  "reset_at": "Dec 27 at 4:17 PM CST",
+  "reset_text": "Dec 27 at 4:17 PM CST",
+  "extra_used_percent": 0.0,
+  "extra_remaining_tokens": 31000000000,
+  "extra_remaining_text": "31B tokens left",
+  "updated_at": "2026-12-24T17:31:12.687574+08:00",
+  "updated_text": "2026-12-24 17:31 CST",
+  "display_text": "Lisa 本周已用 13% · Dec 27 at 4:17 PM CST 重置",
+  "lines": [
+    {
+      "name": "Telegram 桥",
+      "tasks": 1,
+      "runs_per_day": 20,
+      "tokens_per_day": 600000,
+      "note": "估算：5秒轮询脚本不耗token，按每天约20次唤醒×单次约3万上下文估算"
+    },
+    {
+      "name": "Feed 系统脉冲",
+      "tasks": 24,
+      "runs_per_day": 24,
+      "tokens_per_day": 480000,
+      "note": "估算：系统每小时1次×单次约2万上下文"
+    },
+    {
+      "name": "心跳巡检",
+      "tasks": 1,
+      "runs_per_day": 48,
+      "tokens_per_day": 240000,
+      "note": "估算：每30分钟1次×单次约5千上下文"
+    },
+    {
+      "name": "Token 用量同步",
+      "tasks": 9,
+      "runs_per_day": 9,
+      "tokens_per_day": 225000,
+      "note": "估算：每天9次定时同步×单次约2.5万上下文"
+    },
+    {
+      "name": "功能导览与形象",
+      "tasks": 2,
+      "runs_per_day": 1,
+      "tokens_per_day": 17000,
+      "note": "估算：导览每天1次约1.5万，周形象任务摊约2千/天"
+    }
+  ],
+  "lines_note": "估算口径：每天执行次数×单次上下文规模，Muse 不公布分线精确 token，非精确值（2026-12-24 统计启用中 cron+hooks）"
+}
