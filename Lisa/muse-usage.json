@@ -1,15 +1,15 @@
 {
   "plan": "Free",
-  "weekly_used_percent": 18.0,
-  "weekly_remaining_percent": 82.0,
+  "weekly_used_percent": 20.0,
+  "weekly_remaining_percent": 80.0,
   "reset_at": "Dec 27 at 4:17 PM CST",
   "reset_text": "Dec 27 at 4:17 PM CST",
   "extra_used_percent": 0.0,
   "extra_remaining_tokens": 31000000000,
   "extra_remaining_text": "31B tokens left",
-  "updated_at": "2026-12-26T23:58:19.000818+08:00",
-  "updated_text": "2026-12-26 23:58 CST",
-  "display_text": "Lisa 本周已用 18% · Dec 27 at 4:17 PM CST 重置",
+  "updated_at": "2026-12-27T00:18:17.468472+08:00",
+  "updated_text": "2026-12-27 00:18 CST",
+  "display_text": "Lisa 本周已用 20% · Dec 27 at 4:17 PM CST 重置",
   "lines": [
     {
       "name": "Telegram 桥",
